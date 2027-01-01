@@ -1,6 +1,7 @@
 {
   "name": "kappinessonline",
   "version": "0.1.0",
+  "description": "Book an online session with a Kappiness psychologist: choose a time, pay by UPI and join on Google Meet.",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -23,5 +24,8 @@
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
     "tailwindcss": "4.3.3"
+  },
+  "engines": {
+    "node": ">=22.9"
   }
 }
